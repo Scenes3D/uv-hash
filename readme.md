@@ -1,3 +1,5 @@
+<img src="img/preview.jpg" alt="UV Hash Preview" width="100%">
+
 # Three.js TSL template
 
 A minimalist template to start practicing and learning TSL, the Three.js Shading Language
